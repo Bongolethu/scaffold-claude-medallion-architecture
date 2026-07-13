@@ -1,12 +1,12 @@
-#### 2. `.claude/rules/medallion-silver.md`
-This rule guides Claude when cleaning, deduplicating, and standardizing data.
+ 
+### File 5: `.claude/rules/medallion-silver.md`
+*Applies only when Claude works within your cleaning and standardization layer.*
 
 ```markdown
 ---
 paths:
   - "**/silver/**/*.py"
   - "**/silver/**/*.ipynb"
-  - "**/transform/**/*.py"
 ---
 # Medallion Architecture: Silver Stage (Cleaned & Standardized)
 

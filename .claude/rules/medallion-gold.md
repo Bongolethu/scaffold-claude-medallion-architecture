@@ -2,7 +2,6 @@
 paths:
   - "**/gold/**/*.py"
   - "**/gold/**/*.ipynb"
-  - "**/analytics/**/*.py"
 ---
 # Medallion Architecture: Gold Stage (Business-Ready)
 

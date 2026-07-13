@@ -2,7 +2,6 @@
 paths:
   - "**/bronze/**/*.py"
   - "**/bronze/**/*.ipynb"
-  - "**/ingest/**/*.py"
 ---
 # Medallion Architecture: Bronze Stage (Raw Ingestion)
 
